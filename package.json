@@ -1,0 +1,46 @@
+{
+  "name": "chainlens-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for EVM calldata decoding, bytecode risk inspection, Solana SPL mint validation, and live x402 Base USDC API probing/calling.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "chainlens-mcp": "./bin/chainlens-mcp.js"
+  },
+  "exports": {
+    ".": "./src/mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/chainlens-mcp.js",
+    "check": "node --check bin/chainlens-mcp.js && node --check src/evm.js && node --check src/solana.js && node --check src/x402-client.js && node --check src/tools.js && node --check src/mcp.js",
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FOBRYN/chainlens-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "evm",
+    "ethereum",
+    "base",
+    "solana",
+    "usdc",
+    "security",
+    "claude",
+    "cursor",
+    "ai-agents"
+  ]
+}
