@@ -1,5 +1,7 @@
 # chainlens-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fobryn-chainlens-mcp-ffb99815/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fobryn-chainlens-mcp-ffb99815)
+
 Zero-dependency **Model Context Protocol (MCP) Server** for EVM calldata decoding, static bytecode risk analysis, Solana SPL / Token-2022 mint validation, and live **x402 Base USDC** pay-per-call API execution via [`ChainLens x402 API`](https://chainlens-x402-api.dlagdhi.workers.dev).
 
 - **Live Web UI:** [`https://chainlens-web.dlagdhi.workers.dev`](https://chainlens-web.dlagdhi.workers.dev)
